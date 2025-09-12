@@ -24,12 +24,6 @@ st.set_page_config(
 # Title & Description
 # ===============================
 st.title("🌸 Iris Species Predictor")
-st.markdown(
-    """
-    Enter flower measurements below and predict its species
-    using a **Decision Tree Classifier** trained on the classic Iris dataset.
-    """
-)
 
 # ===============================
 # Sidebar Input
@@ -108,3 +102,4 @@ st.markdown("---")
 st.markdown(
     "💡 *Built as part of an academic project using Scikit-learn, Streamlit, and the Iris dataset.*"
 )
+
