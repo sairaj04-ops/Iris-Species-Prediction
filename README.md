@@ -1,5 +1,5 @@
 # Iris-Species-Prediction
-In this project, We worked on the Iris dataset to build a Decision Tree Classifier that can predict the species of a flower based on its sepal and petal measurements.
+In this project, we worked on the Iris dataset to build a Decision Tree Classifier that can predict the species of a flower based on its sepal and petal measurements.
 
 **The workflow included:**
 
